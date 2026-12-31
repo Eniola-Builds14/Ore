@@ -1,0 +1,13 @@
+Part,Type,Quantity,Unit price (CAD),Line total (CAD),Link,Vendor,Funding,Notes,Specification
+Seeed Studio XIAO ESP32-C3,Part,1,8.42,8.42,https://www.digikey.ca/en/products/detail/seeed-technology-co-ltd/113991054/16652880,Digikey,Grant,,Wi-Fi + BLE Microcontroller
+1.28-inch Round TFT LCD Display,Part,1,24.79,33.89,https://www.aliexpress.com/item/1005010378678904.html,Aliexpress,Grant,,240x240 SPI (GC9A01)
+3.7V LiPo Battery,Part,1,7.95,7.95,https://www.adafruit.com/product/1578,Adafruit,Grant,,300mAh-500mAh LiPo cell
+Schottky Diode,Part,1,0.42,0.42,https://www.digikey.ca/en/products/detail/mcc-micro-commercial-components/B5819W-TP/10054438,Digikey,Grant,,SS14 (SMA / SOD-123)
+Mini SPDT Slide Switch,Part,1,0.95,0.95,https://www.adafruit.com/product/805,Adafruit,Grant,,3-Pin Straight THT
+JST-PH 2-pin header,Part,1,0.18,0.18,https://www.digikey.ca/en/products/detail/jst-sales-america-inc/B2B-PH-K-S/926611?s=N4IgTCBcDaICwFYEFoCMB2ADHZA5AIiALoC%2BQA,Digikey,Grant,,"B2B-PH-K-S, 2 mm pitch"
+Spring-Loaded Pogo Pins,Part,2,2.23,23.16,https://www.digikey.ca/en/products/detail/preci-dip/90204-AS/5451908?s=N4IgTCBcDaIIxgQWjgDlQViQOQCIgF0BfIA,Digikey,Grant,,1.5mm diameter brass
+Neodymium Magnets,Part,1,4.11,4.03,https://www.aliexpress.com/item/1005011603330216.html?spm=a2g0o.productlist.main.1.18d07d7c4UAtch&algo_pvid=877b68b6-0189-4f9d-bb75-8a59b6c3ba6b&algo_exp_id=877b68b6-0189-4f9d-bb75-8a59b6c3ba6b-0&pdp_ext_f=%7B%22order%22%3A%22765%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&pdp_npi=6%40dis%21USD%212.98%212.77%21%21%2119.77%2118.39%21%402103138417986790111701084e0f6f%2112000056035335141%21sea%21CA%218350037833%21X%211%210%21n_tag%3A-29911%3Bd%3A6aec132f%3Bm03_new_user%3A-29895%3BpisId%3A5000000222787169&curPageLogUid=LdjzvW0NQZOJ&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005011603330216%7C_p_origin_prod%3A,Aliexpress,Grant,,3mm x 2mm disc magnets
+Male pin header strip,Part,1,4.95,4.95,https://www.adafruit.com/product/392,Adafruit,Grant,,"2.54 mm, pack of 10 strips"
+USB-C Breakout Board,Part,1,2.95,30.85,https://www.adafruit.com/product/4090,Adafruit,Grant,,2-pin VBUS/GND module
+Custom 45mm Circular PCB,PCB,1,2.88,5.04,,JLCPCB,Grant,,2-layer FR-4
+Total,,,,119.84,,,,,
